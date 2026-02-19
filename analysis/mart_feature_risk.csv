@@ -1,0 +1,9 @@
+high_torque_flag,high_wear_flag,high_temp_flag,total_observations,total_failures,failure_rate_percent
+1,1,1,1227,112,9.13
+1,0,1,1286,76,5.91
+1,1,0,1307,70,5.36
+0,1,1,1262,23,1.82
+0,1,0,1222,21,1.72
+1,0,0,1240,19,1.53
+0,0,1,1262,12,0.95
+0,0,0,1194,6,0.50

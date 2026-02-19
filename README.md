@@ -30,6 +30,11 @@ Created KPI tables for analysis:
 - `mart_overall_summary`
 
 ## Power BI Dashboard
+Built an executive dashboard including:
+- Failure rate by machine type
+- Failure rate by RPM band
+- Risk score distribution
+- Overall system health metrics
 
 ## Tools used
 - MySQL

@@ -1,0 +1,4 @@
+rpm_band,total_observations,total_failures,failure_rate_percent
+Low,211,49,23.22
+Mid,7076,241,3.41
+High,2713,49,1.81

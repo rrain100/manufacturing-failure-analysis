@@ -1,0 +1,4 @@
+product_type,total_observations,total_failures,failure_rate_percent
+M,2997,83,2.77
+L,6000,235,3.92
+H,1003,21,2.09

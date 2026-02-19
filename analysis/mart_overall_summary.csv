@@ -1,0 +1,2 @@
+total_records,total_failures,overall_failure_rate_percent,avg_temp_delta,avg_torque,avg_tool_wear
+10000,339,3.4,10,40,108

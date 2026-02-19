@@ -60,5 +60,12 @@ SET
         ELSE 'High'
 	END;
 
+ALTER TABLE maintenance_engineered
+ADD COLUMN risk_score INT;
+
+UPDATE maintenance_engineered
+SET risk_score =
+	high_torque_flag + high_wear_flag + high_temp_flag;
+
 SELECT *
 FROM maintenance_engineered;
