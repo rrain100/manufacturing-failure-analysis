@@ -1,0 +1,2 @@
+SELECT *
+FROM ai4i2020;
